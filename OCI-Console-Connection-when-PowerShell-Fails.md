@@ -19,7 +19,7 @@ For troubleshooting, you break the command in half and run it in two separate ad
 <pre>plink.exe -i c:\bob\key.ppk -N -ssh -P 443 -l ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.antheljrsdy6wiqcywr52u7zkjum5fh6mqqxnvq5mnkl7xtkfnhg34caw7ha -L 5905:ocid1.instance.oc1.eu-frankfurt-1.abtheljr4ixfhqm6g4da54ks2yjaxadmap47g3veaze2gici644alkihukga:5905 instance-console.eu-frankfurt-1.oraclecloud.com</pre>
 <strong>Command 2 to create the VNC endpoint - taken from after the sleep.</strong>
 <pre>plink.exe -i c:\bob\key.ppk -N -L 5900:localhost:5900 -P 5905 localhost -l ocid1.instance.oc1.eu-frankfurt-1.abtheljr4ixfhqm6g4da54ks2yjaxadmap47g3veaze2gici644alkihukga</pre>
-[caption id="attachment_12409" align="alignnone" width="1186"]<img class="alignnone size-full wp-image-12409" src="http://www.happymillfam.com/wp-content/uploads/2019/12/splitcommand.jpg" alt="splitcommand.JPG" width="1186" height="466" /> The commands split out in two separate PowerShell windows - Make sure you hit return you have to hit return or the local VNC endpoint will not start listening.[/caption]
+![](https://github.com/Kevinm-Oracle/Support_Knowlege/blob/master/Images/splitcommand.jpg?raw=true) The commands split out in two separate PowerShell windows - Make sure you hit return you have to hit return or the local VNC endpoint will not start listening.[/caption]
 <h2>Running list of errors and common solutions</h2>
 The following is a list of common issues and their solutions. I'll update the list with new issues as I run into them. If you run into something not in this list leave a comment and I will add it to the list.
 <ul>
@@ -29,7 +29,7 @@ The following is a list of common issues and their solutions. I'll update the li
 </ul>
 </li>
 </ul>
-<img class="alignnone size-full wp-image-12407" src="http://www.happymillfam.com/wp-content/uploads/2019/12/ForgotQuotes.jpg" alt="ForgotQuotes.JPG" width="1185" height="417" /> Added a space to the file path. Did not work without quotes "" around the file name because that is how PowerShell works[/caption]
+![](https://github.com/Kevinm-Oracle/Support_Knowlege/blob/master/Images/ForgotQuotes.jpg?raw=true) Added a space to the file path. Did not work without quotes "" around the file name because that is how PowerShell works[/caption]
 <ul>
  	<li><span id="tab_viewSR_3-21735279951_conversationTop_4_NaN_4_activityComments" class="conversationContent forcewrap" data-bind="mosId: {},parseText: activityComments, regExpFns:$parent.conversationRegExp.regExpFns, regExpFnThis:$parent.conversationRegExp.regExpFnThis, regExpFnArgs:[$parent.header.data()],visible: activityComments().length &gt; 0"><strong>FATAL ERROR: Network error: Connection refused -</strong> There was an error running the first command. Problems and Solutions as follows:
 </span>
@@ -39,7 +39,7 @@ The following is a list of common issues and their solutions. I'll update the li
 </ul>
 </li>
 </ul>
-<img class="alignnone size-full wp-image-12408" src="http://www.happymillfam.com/wp-content/uploads/2019/12/badkeywrongname.jpg" alt="badkeywrongname.JPG" width="1186" height="450" /> The first one I added an A to the end of the key file breaking the key. The second one I used a bad filename.[/caption]
+![](https://github.com/Kevinm-Oracle/Support_Knowlege/blob/master/Images/badkeywrongname.jpg?raw=true)The first one I added an A to the end of the key file breaking the key. The second one I used a bad filename.[/caption]
 <ul>
  	<li><strong>VNC reports connection refused by localhost -</strong> You're trying to connect to 127.0.0.1:5900 or Localhost:5900 in VNC and the connection is refused.  <span id="tab_viewSR_3-21735279951_conversationTop_4_NaN_4_activityComments" class="conversationContent forcewrap" data-bind="mosId: {},parseText: activityComments, regExpFns:$parent.conversationRegExp.regExpFns, regExpFnThis:$parent.conversationRegExp.regExpFnThis, regExpFnArgs:[$parent.header.data()],visible: activityComments().length &gt; 0">Problems and Solutions as follows:</span>
 <ul>
