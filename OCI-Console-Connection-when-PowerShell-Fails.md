@@ -2,7 +2,7 @@
 <h2> Following the directions</h2>
 <a href="https://blogs.oracle.com/cloud-infrastructure/simple-console-connections-for-windows-administrators" target="_blank" rel="noopener noreferrer">Mr. Steve Nelson @ Oracle wrote some brilliant directions covering how to create a serial console connection</a> in OCI. Steve's directions cover how to create a private and public key pair in putty, how to create the console connection in the OCI web console, how to modify the command, and how to connect with VNC. 90% of the time this works every time. Out of the other 10% of the times, customers end up calling my team and asking for help often. In my year with OCI support, I've seen a number of failures with the commands. Enough to have come up with a list of common errors, and some basic troubleshooting suggestions.
 
-<img class="alignnone size-full wp-image-12405" src="http://www.happymillfam.com/wp-content/uploads/2019/12/ItWorked.jpg" alt="ItWorked.JPG" width="1183" height="492" /> What it looks like when it works.  YEAH!! it worked we love that.[/caption]
+![](https://github.com/Kevinm-Oracle/Support_Knowlege/blob/master/Images/ItWorked.jpg?raw=true) What it looks like when it works.  YEAH!! it worked we love that.[/caption]
 <h2>Common troubleshooting - break up</h2>
 First, you should understand some PowerShell basics and what the command provided by Oracle is doing. If we break the command down what it is doing is creating two ssh tunnels to OCI as follows:
 <ol>
