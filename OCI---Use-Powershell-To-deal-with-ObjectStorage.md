@@ -72,4 +72,4 @@ convertfrom-json (invoke-webrequest -Method GET -uri $uri -Headers $Headers -Use
 <h2>Where the Auth Tokens come from</h2>
 Auth Tokens can be created under your user object in the Oracle Cloud web console under Auth Tokens. The token shows up when you create it for you to copy and save. Once you close the box the token can never be seen again in the console. Make sure you save it in a safe place. At this time you're allowed 3 Auth tokens by default. If you require more you'll need to file a limit increase request
 
-<img class="alignnone size-full wp-image-11940" src="http://www.happymillfam.com/wp-content/uploads/2019/08/Screenshot-2019-08-27-at-10.55.32.png" alt="Screenshot 2019-08-27 at 10.55.32.png" width="1483" height="1006" />
+![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screenshot-2019-08-27-at-10.55.32.png)
