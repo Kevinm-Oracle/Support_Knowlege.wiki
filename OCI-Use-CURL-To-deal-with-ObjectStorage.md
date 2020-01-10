@@ -1,4 +1,4 @@
-TLDR - Example curl commands to interact with Oracle OCI Object Storage
+**TLDR - **Example curl commands to interact with Oracle OCI Object Storage
 
 <h2>Creating the URL</h2>
 When you browse to an item in a bucket and click on the three dots next to it and select view details you'll find a URL to your item. You can use this item in a browser or in a curl get command. You cannot use this url in a curl PUT command to upload a file. For my item bob.txt the following URL is displayed, also see the image. - 
