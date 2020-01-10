@@ -15,7 +15,7 @@ Click on the three dots next to your console connection and select <strong>Conne
 
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screen-Shot-2019-03-07-at-10.50.21.png)
 
-The string you copy will not work based on the steps in this post. You have to modify the string with the proper path to yout private key.  To present the key from a file you have use <strong>-i</strong> option for the SSH command to present the key from a file. You need to add a <strong>-i</strong> in two places. Below you can see what you get, and what it looks like after you've added the <strong>-i</strong> and fixed the command.
+The string you copy will not work based on the steps in this post. You have to modify the string with the proper path to your private key.  To present the key from a file you have use <strong>-i</strong> option for the SSH command to present the key from a file. You need to add a <strong>-i</strong> in two places. Below you can see what you get, and what it looks like after you've added the <strong>-i</strong> and fixed the command.
 
 > ssh -o ProxyCommand='ssh -W %h:%p -p 443 ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.abtheljrqv7ik67grjhndbli35hokibguij6ui72uk26lbaryisthk6h5rwa@instance-console.eu-frankfurt-1.oraclecloud.com' ocid1.instance.oc1.eu-frankfurt-1.abtheljrgiyd4ccauxi2iybpq7b7uolaergswsfa3dcexwqn5jb62bpqlkvq
 
