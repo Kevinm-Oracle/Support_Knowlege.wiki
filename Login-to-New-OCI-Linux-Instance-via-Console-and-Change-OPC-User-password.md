@@ -16,9 +16,10 @@ Click on the three dots next to your console connection and select <strong>Conne
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screen-Shot-2019-03-07-at-10.50.21.png)
 
 The string you copy will not work based on the steps in this post. You have to modify the string with the proper path to yout private key.  To present the key from a file you have use <strong>-i</strong> option for the SSH command to present the key from a file. You need to add a <strong>-i</strong> in two places. Below you can see what you get, and what it looks like after you've added the <strong>-i</strong> and fixed the command.
-<pre>ssh -o ProxyCommand='ssh -W %h:%p -p 443 ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.abtheljrqv7ik67grjhndbli35hokibguij6ui72uk26lbaryisthk6h5rwa@instance-console.eu-frankfurt-1.oraclecloud.com' ocid1.instance.oc1.eu-frankfurt-1.abtheljrgiyd4ccauxi2iybpq7b7uolaergswsfa3dcexwqn5jb62bpqlkvq
 
-ssh<strong> -i ./.ssh/HappyKey</strong> -o ProxyCommand='ssh -W %h:%p -p 443 <strong>-i ./.ssh/HappyKey</strong> ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.abtheljrqv7ik67grjhndbli35hokibguij6ui72uk26lbaryisthk6h5rwa@instance-console.eu-frankfurt-1.oraclecloud.com' ocid1.instance.oc1.eu-frankfurt-1.abtheljrgiyd4ccauxi2iybpq7b7uolaergswsfa3dcexwqn5jb62bpqlkvq</pre>
+> ssh -o ProxyCommand='ssh -W %h:%p -p 443 ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.abtheljrqv7ik67grjhndbli35hokibguij6ui72uk26lbaryisthk6h5rwa@instance-console.eu-frankfurt-1.oraclecloud.com' ocid1.instance.oc1.eu-frankfurt-1.abtheljrgiyd4ccauxi2iybpq7b7uolaergswsfa3dcexwqn5jb62bpqlkvq
+
+> ssh<strong> -i ./.ssh/HappyKey</strong> -o ProxyCommand='ssh -W %h:%p -p 443 <strong>-i ./.ssh/HappyKey</strong> ocid1.instanceconsoleconnection.oc1.eu-frankfurt-1.abtheljrqv7ik67grjhndbli35hokibguij6ui72uk26lbaryisthk6h5rwa@instance-console.eu-frankfurt-1.oraclecloud.com' ocid1.instance.oc1.eu-frankfurt-1.abtheljrgiyd4ccauxi2iybpq7b7uolaergswsfa3dcexwqn5jb62bpqlkvq
 
 <h2>Next Step. Take the fixed SSH string above and paste it into a console window.</h2>
 I've used this key before so it did not ask me for the passphrase in the screen capture. The first time you use the key you'll need to enter the passphrase. You'll also not see the login prompt until you hit enter a few times to get the attention of the console. Now we have a console connection where we could login with the OPC default user account. If only we knew the password. Sad face we don't know what the password is yet.
