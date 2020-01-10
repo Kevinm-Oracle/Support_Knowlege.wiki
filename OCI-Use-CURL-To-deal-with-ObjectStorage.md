@@ -1,4 +1,4 @@
-**TLDR - **Example curl commands to interact with Oracle OCI Object Storage
+**TLDR -**  Example curl commands to interact with Oracle OCI Object Storage
 
 <h2>Creating the URL</h2>
 When you browse to an item in a bucket and click on the three dots next to it and select view details you'll find a URL to your item. You can use this item in a browser or in a curl get command. You cannot use this url in a curl PUT command to upload a file. For my item bob.txt the following URL is displayed, also see the image. - 
@@ -43,10 +43,14 @@ kevimill-mac:~ kevimill$ curl -X GET https://swiftobjectstorage.eu-frankfurt-1.o
    }
 ]
 ```
+
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screenshot%202020-01-10%20at%2012.43.13.png)
 
+
 <h3>Download a file</h3>
-To download a file with curl you add the file name to the end of the command used to list items. See below example to view the contents of bob.txt or download the file bob.txt by adding -O to the end of the curl command
+
+To download a file with curl you add the file name to the end of the command used to list items. See below example to view the contents of **bob.txt** or download the file **bob.txt** by adding **-O** to the end of the curl command
+
 
 ```
 kevimill-mac:~ kevimill$ curl -X GET https://swiftobjectstorage.eu-frankfurt-1.oraclecloud.com/v1/customeroperations/HappyKev_FRA/bob.txt 
@@ -57,8 +61,12 @@ kevimill-mac:~ kevimill$ curl -X GET https://swiftobjectstorage.eu-frankfurt-1.o
                                  Dload  Upload   Total   Spent    Left  Speed
 100     2  100     2    0     0      5      0 --:--:-- --:--:-- --:--:--     5
 ```
+
+
 <h3>Upload a file</h3>
-To upload items to the bucket you must be authenticated. For authentication, you'll need an Auth Token, see the last section in this document **_Where the Auth Tokens come from_** for help with that. To upload a file you're going to add a **-u** and a **PUT -T** to your command to include a user name, password, and file to upload. See example command and example output with the **-v **added to make the output more exciting
+
+To upload items to the bucket you must be authenticated. For authentication, you'll need an Auth Token, see the last section in this document  **Where the Auth Tokens come from**  for help with that. To upload a file you're going to add a **-u** and a **PUT -T** to your command to include a user name, password, and file to upload. See example command and example output with the **-v** added to make the output more exciting
+
 
 `curl -u 'kevin.r.miller@oracle.com:7_oOGF)dQC{eYqQjjS4R' -X PUT -T bob.txt https://swiftobjectstorage.eu-frankfurt-1.oraclecloud.com/v1/customeroperations/HappyKev_FRA/bob.txt`
 
