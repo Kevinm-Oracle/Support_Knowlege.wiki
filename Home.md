@@ -1,5 +1,5 @@
 
-Working for the Oracle Infrastructure Support team I've noticed some common issues over the last year. From those common issues, the following how-to and troubleshooting topics have come to be.
+Working for the Oracle Infrastructure Support team I've noticed some common issues. From those common issues, the following how-to and troubleshooting topics have come to be.
 
 If there is something wrong with the documentation or something needs to be added please feel free to setup a pull request and fix the issue. 
 
