@@ -13,4 +13,4 @@ If there is something wrong with the documentation or something needs to be adde
 
 <h2>Object Storage</h2>
 
-[OCI Use Powershell To deal with ObjectStorage](https://github.com/Kevinm-Oracle/Support_Knowlege/wiki/OCI---Use-Powershell-To-deal-with-ObjectStorage) -- Example PowerShell scripts to upload files to Oracle OCI Object storage
+[OCI Use Powershell To deal with ObjectStorage](https://github.com/Kevinm-Oracle/Support_Knowlege/wiki/OCI---Use-Powershell-To-deal-with-ObjectStorage) -- Example PowerShell scripts to list and upload files to Oracle OCI Object storage
