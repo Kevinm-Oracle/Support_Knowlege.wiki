@@ -1,7 +1,12 @@
 <strong>TLDR -</strong> Connect to an Linux instance hosted on Oracle OCI with a SSH Serial connect
 
 <h2>Connecting to the Instance Console</h2>
-You have an instance hosted on OCI and you need to connect to it via a Serial connection. There are two Serial Connection options; one an SSH connection and two a VNC connection. This topic covers the SSH conection from a Linux instance / MAC in my case.  For the purpose of writing this, I created a fresh instance called Happy_Public.
+You have an instance hosted on OCI and you need to connect to it via a serial connection, and you've received an error such as some of the following:
+
+* _**ssh_exchange_identification: Connection closed by remote host**_
+* _**Permission denied (publickey).**_
+
+There are two Serial Connection options; one an SSH connection and two a VNC connection. This topic covers the SSH connection from a Linux instance / MAC in my case.  For the purpose of writing this, I created a fresh instance called Happy_Public.
 
 <h2>Step 1. Open your Happy instance and click Create Console Connection.</h2>
 
@@ -26,3 +31,5 @@ I've used this key before so it did not ask me for the passphrase in the screen 
 
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screen-Shot-2019-03-07-at-11.07.01.png)
 
+If you do not know the password - see the following for instructions to reset the password
+[Resetting the OPC user password via the console](https://github.com/Kevinm-Oracle/Support_Knowlege/wiki/Resetting-the-OPC-user-password-via-the-console)
