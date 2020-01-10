@@ -2,6 +2,7 @@
 <h2>GET list the contents of a bucket</h2>
 I was working a case this week where we needed to test the login credentials of a user trying to access a Bucket in OCI Object Storage. I have a sample Curl command you can run to GET a list of bucket content and PUT / Upload files into a bucket.  The user with the issue was running a Windows instance which does not have curl natively installed. Lucky for us he had a Linux instance in the same network we could test with. Having not touched PowerShell in ages I figured this was a good excuse to crank out some Powershell.
 
+
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screenshot-2019-08-27-at-10.54.58.png)
 
 The process started with an attempt to write a script to list the contents of a bucket. Curl commands can be converted to <strong>Invoke-WebRequest</strong> or <strong>Invoke-RestMethod </strong>commands in PowerShell. For the Oracle stuff, <strong>Invoke-WebRequest</strong> did the trick. Roadblock one, what auth credentials do you use? For basic auth to a bucket with Oracle, you use an Auth token; I'll cover these at the end of this topic and the code comments. For now, let us assume we have the credentials
