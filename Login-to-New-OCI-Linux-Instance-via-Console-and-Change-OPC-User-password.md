@@ -32,7 +32,7 @@ Once you click Reboot go back to the terminal window and click on it to make it 
 <ol>
  	<li>As soon as you see the GRUB boot menu, use the up/down arrows to stop the process, enabling you to use the boot menu.</li>
  	<li>In the boot menu, highlight the top item in the menu, and press <strong>e</strong> to edit the boot entry.</li>
- 	<li>In edit mode, scroll down until you reach the line that starts with either <strong>linuxefi </strong>and add the following to the line: <em><strong>init=/bin/bash</strong></em>
+ 	<li>In edit mode, scroll down until you reach the line that starts with <strong>linuxefi </strong>and add the following to the line: <em><strong>init=/bin/bash</strong></em>
 </li>
 
 ![](https://raw.githubusercontent.com/Kevinm-Oracle/Support_Knowlege/master/Images/Screen-Shot-2019-03-07-at-11.55.30.png)
